@@ -1,0 +1,19 @@
+body { margin: 0; font: 14px/1.4 system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 16px; }
+.spacer { height: 1500px; color: #888; }
+.readout {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+  padding: 8px 16px; background: #222; color: #fff; font: 13px/1.4 ui-monospace, monospace;
+}
+.react-aria-DatePicker { display: flex; flex-direction: column; gap: 4px; margin: 16px 0; }
+.react-aria-Group { display: inline-flex; gap: 4px; align-items: center; }
+.react-aria-DateInput { display: inline-flex; padding: 4px 8px; border: 1px solid #aaa; border-radius: 4px; }
+/* Visible box, no overflow rule: a too-small max-height shows as content spilling out. */
+.react-aria-Popover {
+  padding: 8px; background: #fff; border: 1px solid #aaa; border-radius: 4px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.2);
+}
+.react-aria-Calendar header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.react-aria-Calendar h2 { margin: 0; font-size: 14px; }
+.react-aria-CalendarCell { display: block; width: 32px; line-height: 32px; text-align: center; cursor: pointer; }
+.react-aria-CalendarCell[data-outside-month] { visibility: hidden; }
